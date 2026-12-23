@@ -73,4 +73,3 @@ const defaultStatsSectionConfig = {
 };
 
 export { defaultStatsSectionConfig };
-// auto-sync: 2026-12-23T00:30-3
