@@ -3,6 +3,7 @@ import { changeDeepProperty } from '.';
 import { describe, it, expect } from 'vitest';
 
 describe('UTILS - Deep change object property', () => {
+  // Test suite for changing deep properties safely
   const objInput = {
     prop1: 'some1',
     prop2: 'some2',
