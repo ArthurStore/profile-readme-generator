@@ -4,7 +4,7 @@ import { renderHook } from '@testing-library/react';
 import { useCallbackRef } from './use-callback-ref';
 
 describe('HOOK - useCallbackRef', () => {
-  it('returns a stable callback identity across re-renders when deps are unchanged', () => {
+  it('returns a stable callback identity across multiple re-renders when deps are unchanged', () => {
     const callback = vi.fn();
     const { result, rerender } = renderHook(() => useCallbackRef(callback, []));
 
